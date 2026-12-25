@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+.env
+*.env
+.secrets/
+segredo.json
+protegidas.txt
